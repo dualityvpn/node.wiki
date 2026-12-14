@@ -15,4 +15,4 @@
 
 **Security**
 - [Privacy and security facts](Privacy-and-Security-Facts)
-- [Security policy](https://github.com/dualityvpn/node/blob/main/SECURITY.md)
+- [Security policy](https://github.com/dualityvpn/node/blob/main/.github/SECURITY.md)

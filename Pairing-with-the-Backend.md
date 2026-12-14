@@ -33,7 +33,7 @@ The full request body, and what registration does, are in the backend's
 ## Calls the backend makes
 
 All of them go to the [Gateway API](Gateway-API), from
-[`src/adapters/vpn_server/xrayduality.py`](https://github.com/dualityvpn/backend/blob/main/src/adapters/vpn_server/xrayduality.py) in the
+[`src/adapters/vpn_server/xrayduality.py`](https://github.com/dualityvpn/backend/blob/master/src/adapters/vpn_server/xrayduality.py) in the
 backend.
 
 | When | Call | Notes |

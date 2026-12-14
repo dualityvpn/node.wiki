@@ -68,4 +68,4 @@ This repository publishes no release binaries: the droplet builds the gateway it
 [Pairing with the backend](Pairing-with-the-Backend#registering-a-node).
 
 The Terraform state and the droplet's user data hold the API password; see the known limits in
-[SECURITY.md](https://github.com/dualityvpn/node/blob/main/SECURITY.md#known-limits).
+[SECURITY.md](https://github.com/dualityvpn/node/blob/main/.github/SECURITY.md#known-limits).

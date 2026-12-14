@@ -27,7 +27,7 @@ The routes are registered in [`internal/gateway/handler.go`](https://github.com/
 - Adding a user writes it to the Xray configuration file first and to the running Xray second; a
   failure of the second step undoes the first. See [Architecture](Architecture#how-it-works).
 - Removing a user does not close the user's open connections; see the known limits in
-  [SECURITY.md](https://github.com/dualityvpn/node/blob/main/SECURITY.md#known-limits).
+  [SECURITY.md](https://github.com/dualityvpn/node/blob/main/.github/SECURITY.md#known-limits).
 
 ## Authentication
 

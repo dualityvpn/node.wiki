@@ -36,5 +36,5 @@ The list of servers, their addresses and the tooling that creates them stay priv
 where the servers are, and publishing them would make the servers easy to block.
 
 What counts as a vulnerability here, the limits that are known already, and how to report one:
-[SECURITY.md](https://github.com/dualityvpn/node/blob/main/SECURITY.md). The backend's side of the same data is described in its wiki:
+[SECURITY.md](https://github.com/dualityvpn/node/blob/main/.github/SECURITY.md). The backend's side of the same data is described in its wiki:
 [backend](https://github.com/dualityvpn/backend/wiki).

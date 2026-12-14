@@ -25,7 +25,7 @@ not from the node.
 | [Built on](Built-On) | Xray-core, nginx, gRPC-Go and the other components, with their licences |
 | [Privacy and security facts](Privacy-and-Security-Facts) | What a node records and what it does not |
 
-How to report a vulnerability: [SECURITY.md](https://github.com/dualityvpn/node/blob/main/SECURITY.md).
+How to report a vulnerability: [SECURITY.md](https://github.com/dualityvpn/node/blob/main/.github/SECURITY.md).
 
 ## Licence
 
